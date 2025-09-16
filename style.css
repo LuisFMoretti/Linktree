@@ -1,0 +1,25 @@
+body{
+    background-color: green;
+    text-align: center;
+}
+img{
+    width: 200px;
+    height: 200px;
+    border-radius: 75px;
+}
+
+
+a {
+    background-color: rgb(252, 252, 4);
+    font-family: "Trebuchet MS";
+    color: rgb(0, 0, 0);
+    text-align: center;
+}
+
+a {
+    background-color: aliceblue;
+    font-size: 200px;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+}
